@@ -1,0 +1,81 @@
+#iniciarcad {
+ flex: 1;
+}
+
+#comecar {
+  display: auto;
+  background-size: 0;
+  font-size: 15px;
+  transition: 0.3s;
+  padding: 3px 13px;
+  border-radius: 4px;
+  background-color: rgb(2, 182, 2);
+  color: white;
+}
+#comecar:hover {
+  background-color: rgb(5, 228, 5);
+  font-size: 15px;
+}
+
+#novoFormulario {
+  display: auto;
+  background-size: 0;
+  font-size: 15px;
+  transition: 0.3s;
+  padding: 3px 13px;
+  border-radius: 4px;
+  background-color: rgb(2, 182, 2);
+  color: white;
+  margin-left: 10px;
+}
+#novoFormulario:hover {
+  background-color: rgb(5, 228, 5);
+  font-size: 15px;
+}
+
+body {
+  background-color: white;
+}
+
+#editar {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+.titulo {
+  background-color: rgb(6, 6, 92);
+  color: white;
+  padding: 1rem 2rem;
+  width: 100%;
+  box-sizing: border-box;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+  display: flex;
+  gap: 30px;
+}
+p {
+  margin-top: 3px;
+}
+
+#til {
+  color: white;
+}
+
+aside {
+  width: 200px;
+  min-height: 75vh;
+  background-color: white;
+  border: 2px solid green;
+  color: black;
+  border-radius: 10px;
+}
+
+#iniciarcad {
+  margin-top: 20px;
+  height: 60px;
+}
+
+#formLogo {
+  margin-left: 820px;
+}

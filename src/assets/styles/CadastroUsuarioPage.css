@@ -1,0 +1,74 @@
+#editar img {
+  width: 20px;
+  height: 20px;
+  transition: 0.3s;
+}
+#editar img:hover {
+  width: 25px;
+  height: 25px;
+  background-color: grey;
+}
+
+#tabela td, #tabela th {
+  word-spacing: 5px;
+}
+
+#limpar {
+  margin-right: 120px;
+}
+#voltar {
+  margin-right: 120px;
+}
+
+.btn {
+  border-radius: 4px;
+  background-color: rgb(2, 184, 2);
+  border-color: rgb(1, 167, 1);
+  color: white;
+  background-size: 0;
+  padding: 1px 5px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.btn:hover {
+  background-color: rgb(1, 209, 1);
+}
+
+.grupo {
+  background-color: #eeeeee;
+}
+
+.grupo tr:first-child td {
+  padding-top: 20px;
+}
+
+.grupo tr:last-child td {
+  padding-bottom: 20px;
+}
+
+.form-box {
+  background-color: rgb(100, 99, 99);
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 24px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+input {
+  border-radius: 3px;
+  border-width: 1px;
+}
+
+td {
+  color: black;
+}
+
+table {
+  margin: 0 auto;
+}
+
+#tabela th,
+#tabela td {
+  padding: 4px 18px;
+}

@@ -26,10 +26,6 @@ export function NovoFormulario({ setPagina }: Props) {
   return (
     <>
      <section>
-      <header className="titulo">
-        <h2 id='til'>Seção de cadastro</h2>
-        <p>avançe as paginas para salvar</p>
-      </header>
       <div id="abas" style={{ display: "flex", gap: "4px", width: "500px", margin: "50px auto 0", }}>
         {nomeAbas.map((nome, i) => (
           <button onClick={() => setAba(i)}
@@ -133,11 +129,6 @@ export function NovoFormulario({ setPagina }: Props) {
           </button>
         </div>
       </div>
-      <aside id="aside_novo">
-        <p>Este é um aside para teste e não há nenhum dado ou informação,
-          apenas para preencher texto.
-        </p>
-      </aside>
       </section>
     </>
   );
